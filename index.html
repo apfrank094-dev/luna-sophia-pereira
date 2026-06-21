@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Luna Sophia Pereira</title>
+<meta name="description" content="Luna Sophia Pereira — curated style notes on quiet luxury, old money, and European summer living." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #2b2622;
+    --paper: #efe9e2;
+    --rose: #b98a7a;
+    --gold: #a98a52;
+    --hair: rgba(43,38,34,0.16);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Manrope', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+  header {
+    padding-top: 14vh;
+    padding-bottom: 10vh;
+  }
+  .mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 13px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--rose);
+    margin-bottom: 28px;
+  }
+  h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: clamp(44px, 9vw, 84px);
+    line-height: 1.02;
+    margin: 0 0 22px;
+    letter-spacing: 0.005em;
+  }
+  h1 em {
+    font-style: italic;
+    color: var(--rose);
+  }
+  .lede {
+    font-size: 18px;
+    line-height: 1.65;
+    max-width: 480px;
+    color: rgba(43,38,34,0.78);
+    margin: 0;
+  }
+  .rule {
+    height: 1px;
+    background: var(--hair);
+    margin: 8vh 0 6vh;
+  }
+  .topics {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--hair);
+  }
+  .topic {
+    padding: 26px 0;
+    border-bottom: 1px solid var(--hair);
+  }
+  .topic:nth-child(odd) { border-right: 1px solid var(--hair); padding-right: 24px; }
+  .topic:nth-child(even) { padding-left: 24px; }
+  .topic .num {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    color: var(--gold);
+    font-size: 14px;
+    display: block;
+    margin-bottom: 6px;
+  }
+  .topic .name {
+    font-size: 16px;
+    font-weight: 500;
+  }
+  footer {
+    padding: 8vh 0 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  footer a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--hair);
+    padding-bottom: 2px;
+    font-size: 14px;
+    transition: border-color 0.2s ease, color 0.2s ease;
+  }
+  footer a:hover {
+    color: var(--rose);
+    border-color: var(--rose);
+  }
+  .credit {
+    font-size: 13px;
+    color: rgba(43,38,34,0.5);
+  }
+  @media (max-width: 560px) {
+    .topics { grid-template-columns: 1fr; }
+    .topic:nth-child(odd) { border-right: none; padding-right: 0; }
+    .topic:nth-child(even) { padding-left: 0; }
+  }
+  :focus-visible { outline: 2px solid var(--rose); outline-offset: 3px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="mark">Style Notes</div>
+      <h1>Luna Sophia<br/><em>Pereira</em></h1>
+      <p class="lede">
+        A running record of quiet luxury, old money tailoring, and the kind of
+        European summer that looks effortless because someone planned it
+        carefully. Saved, sorted, and shared one board at a time.
+      </p>
+    </header>
+
+    <div class="rule"></div>
+
+    <div class="topics">
+      <div class="topic"><span class="num">i.</span><span class="name">Old Money</span></div>
+      <div class="topic"><span class="num">ii.</span><span class="name">Quiet Luxury</span></div>
+      <div class="topic"><span class="num">iii.</span><span class="name">European Summer</span></div>
+      <div class="topic"><span class="num">iv.</span><span class="name">Cowgirl Luxury</span></div>
+      <div class="topic"><span class="num">v.</span><span class="name">Y2K</span></div>
+      <div class="topic"><span class="num">vi.</span><span class="name">Lifestyle</span></div>
+    </div>
+
+    <footer>
+      <span class="credit">© 2026 Luna Sophia Pereira</span>
+      <a href="./privacy.html">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
